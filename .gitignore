@@ -1,0 +1,14 @@
+# Maven build folder
+target/
+
+# Java
+*.jar
+*.log
+
+# IDE files
+.idea/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
