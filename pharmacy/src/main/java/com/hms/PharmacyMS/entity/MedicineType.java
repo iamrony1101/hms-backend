@@ -1,0 +1,5 @@
+package com.hms.PharmacyMS.entity;
+
+public enum MedicineType {
+    TABLET, CAPSULE, SYRUP, INJECTION, DROPS, OINTMENT, CREAM, GEL, LOTION, INHALER, SPRAY, POWDER, SUSPENSION, PATCH
+}
